@@ -10,3 +10,27 @@ Our **3DVC Seminar** is held on every **Tuesday** (holidays excepted).
 ## Speakers
 
 The seminar is held in a round-robin fashion.
+
+* Xiaolong Yang
+* Xiaohan Liu
+* Long Zhang
+* Zhengda Lu
+* Ruisong Zhang
+* Xuewei Bian
+* Chaoqun Wang
+* Mengke Yuan
+* Yiqun Wang
+
+## Talk information
+
+***
+2019/4/2
+Speaker: Xiaolong Yang
+Talk title: 
+Paper Link: 
+***
+2019/4/2
+Speaker: Xiaohan Liu
+Talk title: Marr Revisited: 2D-3D Model Alignment via Surface Normal Prediction
+Paper Link: http://www.cs.cmu.edu/~aayushb/marrRevisited/
+***
