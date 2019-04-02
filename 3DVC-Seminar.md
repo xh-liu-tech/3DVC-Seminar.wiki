@@ -24,13 +24,13 @@ The seminar is held in a round-robin fashion.
 ## Talk information
 
 ***
-2019/4/2
-Speaker: Xiaolong Yang
-Talk title: 
-Paper Link: 
+* Date: 2019/4/2
+* Speaker: Xiaolong Yang
+* Talk title: 
+* Paper Link: 
 ***
-2019/4/2
-Speaker: Xiaohan Liu
-Talk title: Marr Revisited: 2D-3D Model Alignment via Surface Normal Prediction
-Paper Link: http://www.cs.cmu.edu/~aayushb/marrRevisited/
+* Date: 2019/4/2
+* Speaker: Xiaohan Liu
+* Talk title: Marr Revisited: 2D-3D Model Alignment via Surface Normal Prediction
+* Paper Link: http://www.cs.cmu.edu/~aayushb/marrRevisited/
 ***
