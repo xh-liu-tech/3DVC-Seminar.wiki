@@ -27,7 +27,7 @@ The seminar is held in a round-robin fashion.
 * Date: 2019/4/2
 * Speaker: Xiaolong Yang
 * Talk title: Partial and Approximate Symmetry Detection for 3D Geometry
-* Paper Link: http://vecg.cs.ucl.ac.uk/Projects/SmartGeometry/approx_symmetry/approx_symm_sig_06.html
+* Paper Link: https://dl.acm.org/citation.cfm?id=1141924
 * Talk title: Symmetrization
 * Paper Link: https://dl.acm.org/citation.cfm?id=1276456
 ***
