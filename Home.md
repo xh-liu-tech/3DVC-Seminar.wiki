@@ -13,14 +13,14 @@ The seminar is held in a round-robin fashion.
 
 * Xiaolong Yang
 * Xiaohan Liu
-* Long Zhang
-* Zhengda Lu
 * Ruisong Zhang
 * Xuewei Bian
 * Chaoqun Wang
 * Mengke Yuan
 * Yiqun Wang
 * Zhongqi Wu
+* Long Zhang
+* Zhengda Lu
 
 ## Talk information
 
