@@ -20,6 +20,7 @@ The seminar is held in a round-robin fashion.
 * Chaoqun Wang
 * Mengke Yuan
 * Yiqun Wang
+* Zhongqi Wu
 
 ## Talk information
 
