@@ -13,8 +13,8 @@ The seminar is held in a round-robin fashion.
 
 * Xiaolong Yang
 * Xiaohan Liu
-* Ruisong Zhang
 * Chaoqun Wang
+* Ruisong Zhang
 * Yiqun Wang
 * Long Zhang
 * Zhengda Lu
