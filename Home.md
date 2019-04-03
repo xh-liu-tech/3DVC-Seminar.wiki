@@ -25,6 +25,11 @@ The seminar is held in a round-robin fashion.
 ## Talk information
 
 ***
+* Date: 2019/4/9
+* Speaker: Chaoqun Wang
+* Talk title:
+* Paper Link:
+***
 * Date: 2019/4/2
 * Speaker: Xiaolong Yang
 * Talk title: Partial and Approximate Symmetry Detection for 3D Geometry (SIGGRAPH 2006)
