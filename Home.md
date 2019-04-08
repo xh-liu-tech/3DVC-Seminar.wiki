@@ -28,7 +28,7 @@ The seminar is held in a round-robin fashion.
 
 ***
 
-* Date: 2019/4/9
+* Date: 2019/4/10
 * Speaker: Chaoqun Wang
 * Talk title: 模型的优化以及移动端部署的介绍
 * Paper Link: <https://www.tensorflow.org/lite/guide>
