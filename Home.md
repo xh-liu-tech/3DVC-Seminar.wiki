@@ -24,7 +24,7 @@ The seminar is held in a round-robin fashion.
 * Mengke Yuan (optional, assigned by supervisor)
 * Zhongqi Wu (optional, assigned by supervisor)
 
-## Seminar information
+## Information
 
 ***
 
