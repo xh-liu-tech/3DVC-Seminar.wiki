@@ -25,6 +25,15 @@ The seminar is held in a round-robin fashion.
 * Zhongqi Wu (optional, assigned by supervisor)
 
 ## Information
+***
+
+* Date: 2019/4/16
+* Speaker: Mengke Yuan
+* Title: Fast and Error-bounded Space-variant Bilater Filtering
+* Link: to be added 
+
+***
+
 
 ***
 
