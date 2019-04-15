@@ -27,7 +27,7 @@ The seminar is held in a round-robin fashion.
 ## Information
 ***
 
-* Date: 2019/4/16
+* Date: 2019/4/17
 * Speaker: Mengke Yuan
 * Title: Fast and Error-bounded Space-variant Bilater Filtering
 * Link: to be added 
