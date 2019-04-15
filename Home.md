@@ -34,9 +34,6 @@ The seminar is held in a round-robin fashion.
 
 ***
 
-
-***
-
 * Date: 2019/4/10
 * Speaker: Chaoqun Wang
 * Title: 模型的优化以及移动端部署的介绍
