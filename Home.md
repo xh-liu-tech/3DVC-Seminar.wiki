@@ -27,6 +27,13 @@ The seminar is held in a round-robin fashion.
 ## Information
 ***
 
+* Date: 2019/4/30
+* Speaker: Ruisong Zhang
+* Title: Rethinking of Inpainting Training
+* Link: to be added 
+
+***
+
 * Date: 2019/4/17
 * Speaker: Mengke Yuan
 * Title: Fast and Error-bounded Space-variant Bilater Filtering
