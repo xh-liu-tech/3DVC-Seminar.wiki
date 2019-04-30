@@ -28,6 +28,13 @@ The seminar is held in a round-robin fashion.
 ***
 
 * Date: 2019/4/30
+* Speaker: Yiqun Wang
+* Title: Co-Segmentation on Mesh
+* Link: to be added 
+
+***
+
+* Date: 2019/4/30
 * Speaker: Ruisong Zhang
 * Title: Rethinking of Inpainting Training
 * Link: to be added 
