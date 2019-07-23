@@ -25,7 +25,6 @@ The seminar is held in a round-robin fashion.
 * Zhongqi Wu (optional, assigned by supervisor)
 
 ## Information
-***
 
 * Date: 2019/7/23
 * Speaker: Xiaolong Yang
