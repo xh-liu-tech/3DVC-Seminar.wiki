@@ -27,6 +27,15 @@ The seminar is held in a round-robin fashion.
 ## Information
 ***
 
+* Date: 2019/7/23
+* Speaker: Xiaolong Yang
+* Title: Recognition and Tracking of Object's Pose in Image/Video
+* Link: <https://www.cv-foundation.org/openaccess/content_cvpr_2015/papers/Zhu_Face_Alignment_by_2015_CVPR_paper.pdf>
+        <http://cvgl.stanford.edu/projects/MDP_tracking/> 
+        <https://ieeexplore.ieee.org/abstract/document/7934426/>
+
+***
+
 * Date: 2019/4/30
 * Speaker: Yiqun Wang
 * Title: Co-Segmentation on Mesh
