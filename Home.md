@@ -18,6 +18,7 @@ The seminar is held in a round-robin fashion.
 * Yiqun Wang
 * Weize Quan
 * Zhongqi Wu
+* Mengke Yuan
 * Long Zhang
 * Zhengda Lu
 
