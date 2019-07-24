@@ -16,6 +16,7 @@ The seminar is held in a round-robin fashion.
 * Chaoqun Wang
 * Ruisong Zhang
 * Yiqun Wang
+* Weize Quan
 * Zhongqi Wu
 * Long Zhang
 * Zhengda Lu
