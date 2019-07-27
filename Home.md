@@ -22,6 +22,13 @@ The seminar is held in a round-robin fashion.
 
 ## Information
 
+* Date: 2019/7/30
+* Speaker: Xiaohan Liu
+* Title: DenseFusion: 6D Object Pose Estimation by Iterative Dense Fusion
+* Link: https://sites.google.com/view/densefusion
+
+***
+
 * Date: 2019/7/23
 * Speaker: Xiaolong Yang
 * Title: Recognition and Tracking of Object's Pose in Image/Video
