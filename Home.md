@@ -24,6 +24,12 @@ The seminar is held in a round-robin fashion.
 * Long Zhang
 
 ## Information
+* Date: 2019/08/06
+* Speaker: Chaoqun Wang
+* Title: Learning Pyramid-Context Encoder Network for High-Quality Image Inpainting (CVPR 2019)
+* Link: https://arxiv.org/abs/1904.07475
+
+***
 
 * Date: 2019/7/31
 * Speaker: Xiaohan Liu
