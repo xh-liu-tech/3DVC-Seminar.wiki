@@ -42,8 +42,7 @@ The seminar is held in a round-robin fashion.
 * Speaker: Xiaolong Yang
 * Title: Recognition and Tracking of Object's Pose in Image/Video
 * Link:   
-  [Face Alignment by Coarse-to-Fine Shape Searching (CVPR2015)](https://www.cvfoundation.org/openaccess/content_cvpr_2015/papers/Zhu_Face_Alignment_by_2015_CVPR_paper.pdf)
-  
+  [Face Alignment by Coarse-to-Fine Shape Searching (CVPR2015)](https://www.cvfoundation.org/openaccess/content_cvpr_2015/papers/Zhu_Face_Alignment_by_2015_CVPR_paper.pdf) 
   [Multi-Objection Tracking (ICCV2015)](http://cvgl.stanford.edu/projects/MDP_tracking/)   
   [Robust 3D Object Tracking from Monocular Images Using Stable Parts (PAMI2017)](https://ieeexplore.ieee.org/abstract/document/7934426/)
 
