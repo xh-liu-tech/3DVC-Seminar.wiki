@@ -26,8 +26,8 @@ The seminar is held in a round-robin fashion.
 ## Information
 * Date: 2019/08/06
 * Speaker: Ruisong Zhang
-* Title: ManTra-Net: Manipulation Tracing Network For Detection And Localization of Image Forgeries With Anomalous Features
-* Link: [Manipulation Tracing Network For Detection And Localization (CVPR 2019)](http://openaccess.thecvf.com/content_CVPR_2019/papers/Wu_ManTra-Net_Manipulation_Tracing_Network_for_Detection_and_Localization_of_Image_CVPR_2019_paper.pdf)
+* Title: ManTra-Net: Manipulation Tracing Network For Detection And Localization of Image Forgeries With Anomalous Features (CVPR 2019)
+* Link: [Manipulation Tracing Network For Detection And Localization](http://openaccess.thecvf.com/content_CVPR_2019/papers/Wu_ManTra-Net_Manipulation_Tracing_Network_for_Detection_and_Localization_of_Image_CVPR_2019_paper.pdf)
 
 ***
 
