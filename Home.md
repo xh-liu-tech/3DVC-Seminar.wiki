@@ -24,6 +24,13 @@ The seminar is held in a round-robin fashion.
 * Long Zhang
 
 ## Information
+* Date: 2019/09/09
+* Speaker: Weize Quan
+* Title: Adversarial Defense by Stratified Convolutional Sparse Coding (CVPR 2019)
+* Link: https://arxiv.org/pdf/1812.00037.pdf
+
+***
+
 * Date: 2019/08/06
 * Speaker: Ruisong Zhang
 * Title: ManTra-Net: Manipulation Tracing Network For Detection And Localization of Image Forgeries With Anomalous Features (CVPR 2019)
