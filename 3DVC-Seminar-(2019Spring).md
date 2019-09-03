@@ -97,5 +97,3 @@ The seminar is held in a round-robin fashion.
 * Speaker: Xiaohan Liu
 * Title: Marr Revisited: 2D-3D Model Alignment via Surface Normal Prediction (CVPR 2016)
 * Link: <http://www.cs.cmu.edu/~aayushb/marrRevisited/>
-
-***
