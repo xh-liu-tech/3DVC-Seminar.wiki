@@ -25,6 +25,13 @@ The seminar is held in a round-robin fashion.
 
 ## Information
 * Date: 2019/09/03
+* Speaker: Yiqun Wang
+* Title: GFrames: Gradient-Based Local Reference Frame (CVPR 2019)
+* Link: http://openaccess.thecvf.com/content_CVPR_2019/papers/Melzi_GFrames_Gradient-Based_Local_Reference_Frame_for_3D_Shape_Matching_CVPR_2019_paper.pdf
+
+***
+
+* Date: 2019/09/03
 * Speaker: Weize Quan
 * Title: Adversarial Defense by Stratified Convolutional Sparse Coding (CVPR 2019)
 * Link: https://arxiv.org/pdf/1812.00037.pdf
@@ -79,7 +86,7 @@ The seminar is held in a round-robin fashion.
 
 * Date: 2019/4/17
 * Speaker: Mengke Yuan
-* Title: Fast and Error-bounded Space-variant Bilater Filtering
+* Title: Fast and Error-bounded Space-variant Bilateral Filtering
 * Link: to be added 
 
 ***
