@@ -24,6 +24,20 @@ The seminar is held in a round-robin fashion.
 * Long Zhang
 
 ## Information
+* Date: 2019/09/10
+* Speaker: Mengke Yuan
+* Title: Side Window Filtering (CVPR 2019 Oral)
+* Link: https://github.com/YuanhaoGong/SideWindowFilter
+
+***
+
+* Date: 2019/09/10
+* Speaker: Zhongqi Wu
+* Title: Deep Hough Voting for 3D Object Detection in Point Clouds (ICCV 2019)
+* Link: https://arxiv.org/abs/1904.09664
+
+***
+
 * Date: 2019/09/03
 * Speaker: Yiqun Wang
 * Title: GFrames: Gradient-Based Local Reference Frame (CVPR 2019)
@@ -35,10 +49,3 @@ The seminar is held in a round-robin fashion.
 * Speaker: Weize Quan
 * Title: Adversarial Defense by Stratified Convolutional Sparse Coding (CVPR 2019)
 * Link: https://arxiv.org/pdf/1812.00037.pdf
-
-***
-
-* Date: 2019/09/10
-* Speaker: Zhongqi Wu
-* Title: Deep Hough Voting for 3D Object Detection in Point Clouds (ICCV 2019)
-* Link: https://arxiv.org/abs/1904.09664
