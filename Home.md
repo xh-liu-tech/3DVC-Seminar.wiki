@@ -35,3 +35,10 @@ The seminar is held in a round-robin fashion.
 * Speaker: Weize Quan
 * Title: Adversarial Defense by Stratified Convolutional Sparse Coding (CVPR 2019)
 * Link: https://arxiv.org/pdf/1812.00037.pdf
+
+***
+
+* Date: 2019/09/10
+* Speaker: Zhongqi Wu
+* Title: Deep Hough Voting for 3D Object Detection in Point Clouds (ICCV 2019)
+* Link: https://arxiv.org/abs/1904.09664
