@@ -22,6 +22,7 @@ The seminar is held in a round-robin fashion.
 * Yanchao Liu
 * Zhengda Lu
 * Long Zhang
+* Lan Chen
 
 ## Information
 * Date: 2019/09/10
