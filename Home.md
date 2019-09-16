@@ -25,11 +25,19 @@ The seminar is held in a round-robin fashion.
 * Lan Chen
 
 ## Information
+***
 
-- Date: 2019/09/17
-- Speaker: Yanchao Liu
-- Title: ShellNet: Efficient Point Cloud Convolutional Neural Networks using Concentric Shells Statistics(ICCV2019)
-- Link: [https://arxiv.org/pdf/1908.06295.pdf](https://arxiv.org/pdf/1908.06295.pdf)
+* Date: 2019/09/17
+* Speaker: Zhengda Lu
+* Title: The Perfect Match : 3D Point Cloud Matching with Smoothed Densities (CVPR 2019)
+* Link: https://arxiv.org/pdf/1811.06879v2.pdf
+
+***
+
+* Date: 2019/09/17
+* Speaker: Yanchao Liu
+* Title: ShellNet: Efficient Point Cloud Convolutional Neural Networks using Concentric Shells Statistics(ICCV2019)
+* Link: [https://arxiv.org/pdf/1908.06295.pdf](https://arxiv.org/pdf/1908.06295.pdf)
 
 ***
 
