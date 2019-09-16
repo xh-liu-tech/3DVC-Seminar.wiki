@@ -35,7 +35,7 @@ The seminar is held in a round-robin fashion.
 
 * Date: 2019/09/17
 * Speaker: Yanchao Liu
-* Title: ShellNet: Efficient Point Cloud Convolutional Neural Networks using Concentric Shells Statistics(ICCV 2019 Oral)
+* Title: ShellNet: Efficient Point Cloud Convolutional Neural Networks using Concentric Shells Statistics (ICCV 2019 Oral)
 * Link: [https://arxiv.org/pdf/1908.06295.pdf](https://arxiv.org/pdf/1908.06295.pdf)
 
 ***
