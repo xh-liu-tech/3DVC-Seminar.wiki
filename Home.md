@@ -23,8 +23,16 @@ The seminar is held in a round-robin fashion.
 * Zhengda Lu
 * Long Zhang
 * Lan Chen
+* Mingxin Yang
 
 ## Information
+
+* Date: 2019/09/24
+* Speaker: Mingxin Yang
+* Title: SMPL: A Skinned Multi-Person Linear Model (SIGGRAPH Asia 2015)
+* Link: http://files.is.tue.mpg.de/black/papers/SMPL2015.pdf
+
+***
 
 * Date: 2019/09/17
 * Speaker: Zhengda Lu
