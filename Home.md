@@ -27,6 +27,13 @@ The seminar is held in a round-robin fashion.
 
 ## Information
 
+* Date: 2019/10/08
+* Speaker: Zhengda Lu
+* Title: The Perfect Match: 3D Point Cloud Matching with Smoothed Densities (CVPR 2019)
+* Link: https://arxiv.org/pdf/1811.06879v2.pdf
+
+***
+
 * Date: 2019/09/24
 * Speaker: Mingxin Yang
 * Title: SMPL: A Skinned Multi-Person Linear Model (SIGGRAPH Asia 2015)
@@ -34,14 +41,7 @@ The seminar is held in a round-robin fashion.
 
 ***
 
-* Date: 2019/09/17
-* Speaker: Zhengda Lu
-* Title: The Perfect Match : 3D Point Cloud Matching with Smoothed Densities (CVPR 2019)
-* Link: https://arxiv.org/pdf/1811.06879v2.pdf
-
-***
-
-* Date: 2019/09/17
+* Date: 2019/09/24
 * Speaker: Yanchao Liu
 * Title: ShellNet: Efficient Point Cloud Convolutional Neural Networks using Concentric Shells Statistics (ICCV 2019 Oral)
 * Link: [https://arxiv.org/pdf/1908.06295.pdf](https://arxiv.org/pdf/1908.06295.pdf)
