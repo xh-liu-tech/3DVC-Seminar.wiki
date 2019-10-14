@@ -26,17 +26,17 @@ The seminar is held in a round-robin fashion.
 * Mingxin Yang
 
 ## Information
-* Date: 2019/10/08
-* Speaker: Zhengda Lu
-* Title: The Perfect Match: 3D Point Cloud Matching with Smoothed Densities (CVPR 2019)
-* Link: https://arxiv.org/pdf/1811.06879v2.pdf
-
-***
 
 * Date: 2019/10/08
 * Speaker: Long Zhang
 * Title: Point-Based Multi-View Stereo Network (ICCV 2019)
 * Link: https://arxiv.org/pdf/1908.04422.pdf
+
+***
+* Date: 2019/10/08
+* Speaker: Zhengda Lu
+* Title: The Perfect Match: 3D Point Cloud Matching with Smoothed Densities (CVPR 2019)
+* Link: https://arxiv.org/pdf/1811.06879v2.pdf
 
 ***
 
