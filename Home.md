@@ -27,6 +27,12 @@ The seminar is held in a round-robin fashion.
 
 ## Information
 
+* Date: 2019/10/15
+* Speaker: Xiaolong Yang
+* Title: iMapper: Interaction-guided Scene Mapping from Monocular Videos
+* Link: http://geometry.cs.ucl.ac.uk/projects/2019/imapper/
+
+***
 * Date: 2019/10/08
 * Speaker: Long Zhang
 * Title: Point-Based Multi-View Stereo Network (ICCV 2019)
